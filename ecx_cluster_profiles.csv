@@ -1,0 +1,4 @@
+cluster,month,volume_kg,price_etb_per_kg,price_volatility_4w,commodity,grade,region,warehouse,season
+0,11.5788,28421.2219,170.9163,0.0,G i,"18,500",Unknown,100,Harvest
+1,1.0,25226.6667,160.6127,0.0,G i,"13,000",Unknown,200,Harvest
+2,11.0,18000.0,138.75,2.5383,Pea Bens,RWPALG,Unknown,Kombolcha,Harvest

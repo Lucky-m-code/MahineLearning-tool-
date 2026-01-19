@@ -1,0 +1,146 @@
+================================================================================
+ECX MARKET CLUSTER ANALYSIS REPORT
+================================================================================
+Generated: 2026-01-19 23:19:40
+Total records analyzed: 403
+Number of clusters: 3
+
+1. EXECUTIVE SUMMARY
+----------------------------------------
+
+Cluster 0 (General/Average):
+  • Size: 311 records (77.2% of market)
+  • Type: General/Average
+
+Cluster 1 (General/Average):
+  • Size: 90 records (22.3% of market)
+  • Type: General/Average
+
+Cluster 2 (Volatile/Speculative):
+  • Size: 2 records (0.5% of market)
+  • Type: Volatile/Speculative
+
+
+2. DETAILED CLUSTER ANALYSIS
+----------------------------------------
+
+############################################################
+CLUSTER 0
+############################################################
+
+Size: 311 records
+
+Price Statistics (ETB/kg):
+  • Average: 170.92
+  • Standard Deviation: 19.87
+  • Range: 130.00 - 205.00
+
+Volume Statistics (kg):
+  • Average per transaction: 28421
+  • Total volume: 8839000
+
+Top Commodities:
+  • Coffee: 119 (38.3%)
+  • Sesame: 86 (27.7%)
+  • Green Mung Bean: 56 (18.0%)
+
+Seasonal Distribution:
+  • Harvest: 311 (100.0%)
+
+Sample Records:
+
+  [1] Coffee
+     • Price: 135.60 ETB/kg
+     • Volume: 6800 kg
+     • Warehouse: 68
+     • Season: Harvest
+
+  [2] Coffee
+     • Price: 137.69 ETB/kg
+     • Volume: 17900 kg
+     • Warehouse: 179
+     • Season: Harvest
+
+  [3] Coffee
+     • Price: 138.00 ETB/kg
+     • Volume: 5200 kg
+     • Warehouse: 52
+     • Season: Harvest
+
+############################################################
+CLUSTER 1
+############################################################
+
+Size: 90 records
+
+Price Statistics (ETB/kg):
+  • Average: 160.61
+  • Standard Deviation: 18.64
+  • Range: 125.00 - 193.50
+
+Volume Statistics (kg):
+  • Average per transaction: 25227
+  • Total volume: 2270400
+
+Top Commodities:
+  • Coffee: 32 (35.6%)
+  • Sesame: 25 (27.8%)
+  • Grain: 11 (12.2%)
+
+Seasonal Distribution:
+  • Harvest: 90 (100.0%)
+
+Sample Records:
+
+  [1] Coffee
+     • Price: 143.20 ETB/kg
+     • Volume: 15300 kg
+     • Warehouse: 153
+     • Season: Harvest
+
+  [2] Coffee
+     • Price: 145.12 ETB/kg
+     • Volume: 16800 kg
+     • Warehouse: 168
+     • Season: Harvest
+
+  [3] Coffee
+     • Price: 145.25 ETB/kg
+     • Volume: 15700 kg
+     • Warehouse: 157
+     • Season: Harvest
+
+############################################################
+CLUSTER 2
+############################################################
+
+Size: 2 records
+
+Price Statistics (ETB/kg):
+  • Average: 138.75
+  • Standard Deviation: 1.06
+  • Range: 138.00 - 139.50
+
+Volume Statistics (kg):
+  • Average per transaction: 18000
+  • Total volume: 36000
+
+Top Commodities:
+  • Pea Beans: 2 (100.0%)
+
+Seasonal Distribution:
+  • Harvest: 2 (100.0%)
+
+Sample Records:
+
+  [1] Pea Beans
+     • Price: 139.50 ETB/kg
+     • Volume: 25000 kg
+     • Warehouse: Kombolcha
+     • Season: Harvest
+
+  [2] Pea Beans
+     • Price: 138.00 ETB/kg
+     • Volume: 11000 kg
+     • Warehouse: Kombolcha
+     • Season: Harvest

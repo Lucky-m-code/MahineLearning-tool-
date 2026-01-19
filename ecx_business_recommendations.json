@@ -1,0 +1,728 @@
+[
+  {
+    "sample": "Coffee - Standard Quality",
+    "stakeholder": "farmer",
+    "prediction": {
+      "predicted_cluster": 1,
+      "cluster_name": "DOMESTIC BULK MARKET",
+      "confidence": 0.3964284349020454,
+      "distance_to_center": 1.522523391257473,
+      "all_distances": [
+        3.1328072146999686,
+        1.522523391257473,
+        14.465731017225558
+      ],
+      "profile": {
+        "name": "DOMESTIC BULK MARKET",
+        "characteristics": [
+          "High volume trading",
+          "Competitive prices",
+          "Domestic focus",
+          "Staple commodities"
+        ],
+        "typical_commodities": [
+          "Coffee",
+          "Grains"
+        ],
+        "price_range": "Medium",
+        "volatility": "Medium",
+        "volume": "High"
+      },
+      "timestamp": "2026-01-19T22:08:07.201692",
+      "observation_summary": {
+        "commodity": "Coffee",
+        "price_etb_per_kg": 135.6,
+        "volume_kg": 6800.0,
+        "warehouse": "68",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "farmer",
+      "cluster": 1,
+      "cluster_name": "DOMESTIC BULK MARKET",
+      "risk_assessment": {
+        "level": "Medium",
+        "advice": "\ud83d\udd04 Moderate risk - monitor market changes",
+        "confidence": 0.3964284349020454
+      },
+      "action_items": [
+        "\ud83c\udfea Sell to domestic buyers",
+        "\ud83d\udce6 Optimize for volume",
+        "\ud83d\udcca Monitor local market prices",
+        "\ud83e\udd1d Build relationships with local traders"
+      ],
+      "market_opportunities": [
+        "Local cooperatives",
+        "Volume discounts",
+        "Regular buyers"
+      ],
+      "timing_suggestions": "Sell early in domestic trading sessions"
+    }
+  },
+  {
+    "sample": "Coffee - Standard Quality",
+    "stakeholder": "trader",
+    "prediction": {
+      "predicted_cluster": 1,
+      "cluster_name": "DOMESTIC BULK MARKET",
+      "confidence": 0.3964284349020454,
+      "distance_to_center": 1.522523391257473,
+      "all_distances": [
+        3.1328072146999686,
+        1.522523391257473,
+        14.465731017225558
+      ],
+      "profile": {
+        "name": "DOMESTIC BULK MARKET",
+        "characteristics": [
+          "High volume trading",
+          "Competitive prices",
+          "Domestic focus",
+          "Staple commodities"
+        ],
+        "typical_commodities": [
+          "Coffee",
+          "Grains"
+        ],
+        "price_range": "Medium",
+        "volatility": "Medium",
+        "volume": "High"
+      },
+      "timestamp": "2026-01-19T22:08:07.201692",
+      "observation_summary": {
+        "commodity": "Coffee",
+        "price_etb_per_kg": 135.6,
+        "volume_kg": 6800.0,
+        "warehouse": "68",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "trader",
+      "cluster": 1,
+      "cluster_name": "DOMESTIC BULK MARKET",
+      "risk_assessment": {
+        "level": "Medium",
+        "advice": "\ud83d\udd04 Moderate risk - monitor market changes",
+        "confidence": 0.3964284349020454
+      },
+      "action_items": [
+        "\ud83d\ude9a Optimize logistics for volume",
+        "\ud83d\udcb0 Competitive pricing strategy",
+        "\ud83d\udcca Monitor inventory levels",
+        "\ud83c\udfea Strengthen domestic network"
+      ],
+      "market_opportunities": [
+        "Bulk transactions",
+        "Regular supply",
+        "Distribution networks"
+      ],
+      "timing_suggestions": "Focus on regular trading hours"
+    }
+  },
+  {
+    "sample": "Coffee - Standard Quality",
+    "stakeholder": "exporter",
+    "prediction": {
+      "predicted_cluster": 1,
+      "cluster_name": "DOMESTIC BULK MARKET",
+      "confidence": 0.3964284349020454,
+      "distance_to_center": 1.522523391257473,
+      "all_distances": [
+        3.1328072146999686,
+        1.522523391257473,
+        14.465731017225558
+      ],
+      "profile": {
+        "name": "DOMESTIC BULK MARKET",
+        "characteristics": [
+          "High volume trading",
+          "Competitive prices",
+          "Domestic focus",
+          "Staple commodities"
+        ],
+        "typical_commodities": [
+          "Coffee",
+          "Grains"
+        ],
+        "price_range": "Medium",
+        "volatility": "Medium",
+        "volume": "High"
+      },
+      "timestamp": "2026-01-19T22:08:07.201692",
+      "observation_summary": {
+        "commodity": "Coffee",
+        "price_etb_per_kg": 135.6,
+        "volume_kg": 6800.0,
+        "warehouse": "68",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "exporter",
+      "cluster": 1,
+      "cluster_name": "DOMESTIC BULK MARKET",
+      "risk_assessment": {
+        "level": "Medium",
+        "advice": "\ud83d\udd04 Moderate risk - monitor market changes",
+        "confidence": 0.3964284349020454
+      },
+      "action_items": [
+        "\ud83d\udce6 Bulk purchasing opportunities",
+        "\ud83d\udcb0 Competitive sourcing",
+        "\ud83d\ude9a Efficient logistics planning",
+        "\ud83c\udfed Build reliable supply chains"
+      ],
+      "market_opportunities": [
+        "Bulk exports",
+        "Competitive pricing",
+        "Supply chain efficiency"
+      ],
+      "timing_suggestions": "Purchase during high-volume trading"
+    }
+  },
+  {
+    "sample": "Sesame - Export Quality",
+    "stakeholder": "farmer",
+    "prediction": {
+      "predicted_cluster": 0,
+      "cluster_name": "PREMIUM EXPORT MARKET",
+      "confidence": 0.26439331134416777,
+      "distance_to_center": 2.7822439414825952,
+      "all_distances": [
+        2.7822439414825952,
+        3.3767807756088284,
+        14.470329957630433
+      ],
+      "profile": {
+        "name": "PREMIUM EXPORT MARKET",
+        "characteristics": [
+          "High-quality commodities",
+          "Stable prices",
+          "Export-oriented",
+          "Consistent demand"
+        ],
+        "typical_commodities": [
+          "Sesame",
+          "Specialty Coffee"
+        ],
+        "price_range": "Medium to High",
+        "volatility": "Low",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.283694",
+      "observation_summary": {
+        "commodity": "Sesame",
+        "price_etb_per_kg": 136.0,
+        "volume_kg": 31100.0,
+        "warehouse": "WolaytaSodo",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "farmer",
+      "cluster": 0,
+      "cluster_name": "PREMIUM EXPORT MARKET",
+      "risk_assessment": {
+        "level": "Low",
+        "advice": "\u2705 Lower risk - stable market conditions",
+        "confidence": 0.26439331134416777
+      },
+      "action_items": [
+        "\ud83c\udfaf Target export markets",
+        "\ud83d\udcb0 Command premium prices",
+        "\ud83d\udcc8 Focus on quality certification",
+        "\ud83c\udf0d Build international connections"
+      ],
+      "market_opportunities": [
+        "Export markets",
+        "Premium pricing",
+        "Quality certifications"
+      ],
+      "timing_suggestions": "Sell during international market hours"
+    }
+  },
+  {
+    "sample": "Sesame - Export Quality",
+    "stakeholder": "trader",
+    "prediction": {
+      "predicted_cluster": 0,
+      "cluster_name": "PREMIUM EXPORT MARKET",
+      "confidence": 0.26439331134416777,
+      "distance_to_center": 2.7822439414825952,
+      "all_distances": [
+        2.7822439414825952,
+        3.3767807756088284,
+        14.470329957630433
+      ],
+      "profile": {
+        "name": "PREMIUM EXPORT MARKET",
+        "characteristics": [
+          "High-quality commodities",
+          "Stable prices",
+          "Export-oriented",
+          "Consistent demand"
+        ],
+        "typical_commodities": [
+          "Sesame",
+          "Specialty Coffee"
+        ],
+        "price_range": "Medium to High",
+        "volatility": "Low",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.283694",
+      "observation_summary": {
+        "commodity": "Sesame",
+        "price_etb_per_kg": 136.0,
+        "volume_kg": 31100.0,
+        "warehouse": "WolaytaSodo",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "trader",
+      "cluster": 0,
+      "cluster_name": "PREMIUM EXPORT MARKET",
+      "risk_assessment": {
+        "level": "Low",
+        "advice": "\u2705 Lower risk - stable market conditions",
+        "confidence": 0.26439331134416777
+      },
+      "action_items": [
+        "\ud83c\udf10 Source for export clients",
+        "\u2b50 Emphasize quality assurance",
+        "\ud83d\udcc8 Target premium markets",
+        "\ud83e\udd1d Build export partnerships"
+      ],
+      "market_opportunities": [
+        "International clients",
+        "Premium products",
+        "Long-term contracts"
+      ],
+      "timing_suggestions": "Trade during export market peaks"
+    }
+  },
+  {
+    "sample": "Sesame - Export Quality",
+    "stakeholder": "exporter",
+    "prediction": {
+      "predicted_cluster": 0,
+      "cluster_name": "PREMIUM EXPORT MARKET",
+      "confidence": 0.26439331134416777,
+      "distance_to_center": 2.7822439414825952,
+      "all_distances": [
+        2.7822439414825952,
+        3.3767807756088284,
+        14.470329957630433
+      ],
+      "profile": {
+        "name": "PREMIUM EXPORT MARKET",
+        "characteristics": [
+          "High-quality commodities",
+          "Stable prices",
+          "Export-oriented",
+          "Consistent demand"
+        ],
+        "typical_commodities": [
+          "Sesame",
+          "Specialty Coffee"
+        ],
+        "price_range": "Medium to High",
+        "volatility": "Low",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.283694",
+      "observation_summary": {
+        "commodity": "Sesame",
+        "price_etb_per_kg": 136.0,
+        "volume_kg": 31100.0,
+        "warehouse": "WolaytaSodo",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "exporter",
+      "cluster": 0,
+      "cluster_name": "PREMIUM EXPORT MARKET",
+      "risk_assessment": {
+        "level": "Low",
+        "advice": "\u2705 Lower risk - stable market conditions",
+        "confidence": 0.26439331134416777
+      },
+      "action_items": [
+        "\ud83c\udfaf Source from this cluster",
+        "\u2b50 Quality consistency is key",
+        "\ud83d\udcdd Secure long-term contracts",
+        "\ud83c\udf0d Target premium international markets"
+      ],
+      "market_opportunities": [
+        "Premium international markets",
+        "Quality assurance",
+        "Brand building"
+      ],
+      "timing_suggestions": "Source during quality verification periods"
+    }
+  },
+  {
+    "sample": "Green Mung Bean - High Price",
+    "stakeholder": "farmer",
+    "prediction": {
+      "predicted_cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "confidence": 0.06570108888785371,
+      "distance_to_center": 14.220447894051144,
+      "all_distances": [
+        27.986268552060064,
+        28.126789531506247,
+        14.220447894051144
+      ],
+      "profile": {
+        "name": "VOLATILE/SPECULATIVE MARKET",
+        "characteristics": [
+          "Price fluctuations",
+          "Higher risk",
+          "Opportunistic trading",
+          "Variable demand"
+        ],
+        "typical_commodities": [
+          "All commodities"
+        ],
+        "price_range": "Wide range",
+        "volatility": "High",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.403691",
+      "observation_summary": {
+        "commodity": "Green Mung Bean",
+        "price_etb_per_kg": 200.0,
+        "volume_kg": 15000.0,
+        "warehouse": "Unknown",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "farmer",
+      "cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "risk_assessment": {
+        "level": "High",
+        "advice": "\u26a0\ufe0f Higher risk - consider risk management strategies",
+        "confidence": 0.06570108888785371
+      },
+      "action_items": [
+        "\u26a0\ufe0f Monitor price volatility",
+        "\ud83d\udcc5 Consider staggered selling",
+        "\ud83d\udee1\ufe0f Use hedging strategies",
+        "\ud83d\udcf1 Stay updated with market news"
+      ],
+      "market_opportunities": [
+        "Price peaks",
+        "Niche markets",
+        "Special buyers"
+      ],
+      "timing_suggestions": "Monitor and sell during price spikes"
+    }
+  },
+  {
+    "sample": "Green Mung Bean - High Price",
+    "stakeholder": "trader",
+    "prediction": {
+      "predicted_cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "confidence": 0.06570108888785371,
+      "distance_to_center": 14.220447894051144,
+      "all_distances": [
+        27.986268552060064,
+        28.126789531506247,
+        14.220447894051144
+      ],
+      "profile": {
+        "name": "VOLATILE/SPECULATIVE MARKET",
+        "characteristics": [
+          "Price fluctuations",
+          "Higher risk",
+          "Opportunistic trading",
+          "Variable demand"
+        ],
+        "typical_commodities": [
+          "All commodities"
+        ],
+        "price_range": "Wide range",
+        "volatility": "High",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.403691",
+      "observation_summary": {
+        "commodity": "Green Mung Bean",
+        "price_etb_per_kg": 200.0,
+        "volume_kg": 15000.0,
+        "warehouse": "Unknown",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "trader",
+      "cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "risk_assessment": {
+        "level": "High",
+        "advice": "\u26a0\ufe0f Higher risk - consider risk management strategies",
+        "confidence": 0.06570108888785371
+      },
+      "action_items": [
+        "\u26a1 Quick response to price changes",
+        "\ud83d\udcca Use technical analysis",
+        "\ud83d\udd04 Flexible trading strategy",
+        "\ud83d\udcc8 Capitalize on arbitrage opportunities"
+      ],
+      "market_opportunities": [
+        "Arbitrage",
+        "Quick trades",
+        "Speculative positions"
+      ],
+      "timing_suggestions": "Be ready for quick, opportunistic trades"
+    }
+  },
+  {
+    "sample": "Green Mung Bean - High Price",
+    "stakeholder": "exporter",
+    "prediction": {
+      "predicted_cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "confidence": 0.06570108888785371,
+      "distance_to_center": 14.220447894051144,
+      "all_distances": [
+        27.986268552060064,
+        28.126789531506247,
+        14.220447894051144
+      ],
+      "profile": {
+        "name": "VOLATILE/SPECULATIVE MARKET",
+        "characteristics": [
+          "Price fluctuations",
+          "Higher risk",
+          "Opportunistic trading",
+          "Variable demand"
+        ],
+        "typical_commodities": [
+          "All commodities"
+        ],
+        "price_range": "Wide range",
+        "volatility": "High",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.403691",
+      "observation_summary": {
+        "commodity": "Green Mung Bean",
+        "price_etb_per_kg": 200.0,
+        "volume_kg": 15000.0,
+        "warehouse": "Unknown",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "exporter",
+      "cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "risk_assessment": {
+        "level": "High",
+        "advice": "\u26a0\ufe0f Higher risk - consider risk management strategies",
+        "confidence": 0.06570108888785371
+      },
+      "action_items": [
+        "\u26a0\ufe0f Higher risk assessment needed",
+        "\ud83d\udcca Dynamic pricing strategy",
+        "\ud83d\udd04 Flexible sourcing",
+        "\ud83d\udcc8 Capitalize on price dips"
+      ],
+      "market_opportunities": [
+        "Opportunistic exports",
+        "Market timing",
+        "Risk-managed deals"
+      ],
+      "timing_suggestions": "Time purchases during price dips"
+    }
+  },
+  {
+    "sample": "New Coffee - Premium",
+    "stakeholder": "farmer",
+    "prediction": {
+      "predicted_cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "confidence": 0.10511050692420701,
+      "distance_to_center": 8.513796757930956,
+      "all_distances": [
+        9.616278757166675,
+        9.52925809207067,
+        8.513796757930956
+      ],
+      "profile": {
+        "name": "VOLATILE/SPECULATIVE MARKET",
+        "characteristics": [
+          "Price fluctuations",
+          "Higher risk",
+          "Opportunistic trading",
+          "Variable demand"
+        ],
+        "typical_commodities": [
+          "All commodities"
+        ],
+        "price_range": "Wide range",
+        "volatility": "High",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.501690",
+      "observation_summary": {
+        "commodity": "Coffee",
+        "price_etb_per_kg": 250.0,
+        "volume_kg": 5000.0,
+        "warehouse": "Addis Ababa",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "farmer",
+      "cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "risk_assessment": {
+        "level": "High",
+        "advice": "\u26a0\ufe0f Higher risk - consider risk management strategies",
+        "confidence": 0.10511050692420701
+      },
+      "action_items": [
+        "\u26a0\ufe0f Monitor price volatility",
+        "\ud83d\udcc5 Consider staggered selling",
+        "\ud83d\udee1\ufe0f Use hedging strategies",
+        "\ud83d\udcf1 Stay updated with market news"
+      ],
+      "market_opportunities": [
+        "Price peaks",
+        "Niche markets",
+        "Special buyers"
+      ],
+      "timing_suggestions": "Monitor and sell during price spikes"
+    }
+  },
+  {
+    "sample": "New Coffee - Premium",
+    "stakeholder": "trader",
+    "prediction": {
+      "predicted_cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "confidence": 0.10511050692420701,
+      "distance_to_center": 8.513796757930956,
+      "all_distances": [
+        9.616278757166675,
+        9.52925809207067,
+        8.513796757930956
+      ],
+      "profile": {
+        "name": "VOLATILE/SPECULATIVE MARKET",
+        "characteristics": [
+          "Price fluctuations",
+          "Higher risk",
+          "Opportunistic trading",
+          "Variable demand"
+        ],
+        "typical_commodities": [
+          "All commodities"
+        ],
+        "price_range": "Wide range",
+        "volatility": "High",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.501690",
+      "observation_summary": {
+        "commodity": "Coffee",
+        "price_etb_per_kg": 250.0,
+        "volume_kg": 5000.0,
+        "warehouse": "Addis Ababa",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "trader",
+      "cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "risk_assessment": {
+        "level": "High",
+        "advice": "\u26a0\ufe0f Higher risk - consider risk management strategies",
+        "confidence": 0.10511050692420701
+      },
+      "action_items": [
+        "\u26a1 Quick response to price changes",
+        "\ud83d\udcca Use technical analysis",
+        "\ud83d\udd04 Flexible trading strategy",
+        "\ud83d\udcc8 Capitalize on arbitrage opportunities"
+      ],
+      "market_opportunities": [
+        "Arbitrage",
+        "Quick trades",
+        "Speculative positions"
+      ],
+      "timing_suggestions": "Be ready for quick, opportunistic trades"
+    }
+  },
+  {
+    "sample": "New Coffee - Premium",
+    "stakeholder": "exporter",
+    "prediction": {
+      "predicted_cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "confidence": 0.10511050692420701,
+      "distance_to_center": 8.513796757930956,
+      "all_distances": [
+        9.616278757166675,
+        9.52925809207067,
+        8.513796757930956
+      ],
+      "profile": {
+        "name": "VOLATILE/SPECULATIVE MARKET",
+        "characteristics": [
+          "Price fluctuations",
+          "Higher risk",
+          "Opportunistic trading",
+          "Variable demand"
+        ],
+        "typical_commodities": [
+          "All commodities"
+        ],
+        "price_range": "Wide range",
+        "volatility": "High",
+        "volume": "Variable"
+      },
+      "timestamp": "2026-01-19T22:08:07.501690",
+      "observation_summary": {
+        "commodity": "Coffee",
+        "price_etb_per_kg": 250.0,
+        "volume_kg": 5000.0,
+        "warehouse": "Addis Ababa",
+        "season": "Harvest"
+      }
+    },
+    "recommendations": {
+      "stakeholder": "exporter",
+      "cluster": 2,
+      "cluster_name": "VOLATILE/SPECULATIVE MARKET",
+      "risk_assessment": {
+        "level": "High",
+        "advice": "\u26a0\ufe0f Higher risk - consider risk management strategies",
+        "confidence": 0.10511050692420701
+      },
+      "action_items": [
+        "\u26a0\ufe0f Higher risk assessment needed",
+        "\ud83d\udcca Dynamic pricing strategy",
+        "\ud83d\udd04 Flexible sourcing",
+        "\ud83d\udcc8 Capitalize on price dips"
+      ],
+      "market_opportunities": [
+        "Opportunistic exports",
+        "Market timing",
+        "Risk-managed deals"
+      ],
+      "timing_suggestions": "Time purchases during price dips"
+    }
+  }
+]

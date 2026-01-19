@@ -1,0 +1,9 @@
+{
+  "n_clusters": 3,
+  "silhouette": 0.25711621319255057,
+  "davies_bouldin": 1.102943542173193,
+  "calinski_harabasz": 103.65785145415548,
+  "inertia": 1607.9280157747407,
+  "pca_components": 113,
+  "variance_explained": 0.9002221931069468
+}

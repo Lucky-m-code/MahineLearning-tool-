@@ -1,0 +1,404 @@
+commodity,grade,warehouse,region,month,price_etb_per_kg,volume_kg,price_volatility_4w,season,cluster
+Coffee,"13,560",68,Unknown,11,135.6,6800.0,0.0,Harvest,0
+Coffee,"13,700",179,Unknown,11,137.69,17900.0,0.0,Harvest,0
+Coffee,"13,800",52,Unknown,11,138.0,5200.0,0.0,Harvest,0
+Coffee,"14,320",153,Unknown,1,143.2,15300.0,0.0,Harvest,1
+Coffee,"14,360",210,Unknown,11,143.6,21000.0,0.0,Harvest,0
+Coffee,"14,400",109,Unknown,12,144.0,10900.0,0.0,Harvest,0
+Coffee,"14,400",213,Unknown,11,144.0,21300.0,0.0,Harvest,0
+Coffee,"14,420",141,Unknown,11,144.2,14100.0,0.0,Harvest,0
+Coffee,"14,490",75,Unknown,11,144.9,7500.0,0.0,Harvest,0
+Coffee,"14,500",168,Unknown,1,145.12,16800.0,0.0,Harvest,1
+Coffee,"14,500",224,Unknown,11,145.0,22400.0,0.0,Harvest,0
+Coffee,"14,500",70,Unknown,11,145.0,7000.0,0.0,Harvest,0
+Coffee,"14,500",77,Unknown,11,145.0,7700.0,0.0,Harvest,0
+Coffee,"14,510",411,Unknown,11,145.29,41100.0,0.0,Harvest,0
+Coffee,"14,525",157,Unknown,1,145.25,15700.0,0.0,Harvest,1
+Coffee,"14,580",150,Unknown,11,145.8,15000.0,0.0,Harvest,0
+Coffee,"14,600",214,Unknown,12,146.0,21400.0,0.0,Harvest,0
+Coffee,"14,610",70,Unknown,11,146.1,7000.0,0.0,Harvest,0
+Coffee,"14,610",74,Unknown,11,146.1,7400.0,0.0,Harvest,0
+Coffee,"14,700",211,Unknown,1,147.0,21100.0,0.0,Harvest,1
+Coffee,"14,800",150,Unknown,12,148.0,15000.0,0.0,Harvest,0
+Coffee,"14,950",339,Unknown,1,149.51,33900.0,0.0,Harvest,1
+Coffee,"14,990",230,Unknown,1,149.97,23000.0,0.0,Harvest,1
+Coffee,"14,999",380,Unknown,12,150.0,38000.0,0.0,Harvest,0
+Coffee,"15,000",183,Unknown,12,150.0,18300.0,0.0,Harvest,0
+Coffee,"15,000",210,Unknown,1,150.0,21000.0,0.0,Harvest,1
+Coffee,"15,000",268,Unknown,12,150.71,26800.0,0.0,Harvest,0
+Coffee,"15,015",211,Unknown,1,150.15,21100.0,0.0,Harvest,1
+Coffee,"15,050",308,Unknown,1,150.5,30800.0,0.0,Harvest,1
+Coffee,"15,051",200,Unknown,1,150.51,20000.0,0.0,Harvest,1
+Coffee,"15,200",200,Unknown,11,152.0,20000.0,0.0,Harvest,0
+Coffee,"15,302",86,Unknown,12,153.02,8600.0,0.0,Harvest,0
+Coffee,"15,350",372,Unknown,12,153.7,37200.0,0.0,Harvest,0
+Coffee,"15,400",140,Unknown,12,154.53,14000.0,0.0,Harvest,0
+Coffee,"15,400",143,Unknown,12,154.0,14300.0,0.0,Harvest,0
+Coffee,"15,500",60,Unknown,12,155.0,6000.0,0.0,Harvest,0
+Coffee,"15,555",60,Unknown,12,155.55,6000.0,0.0,Harvest,0
+Coffee,"15,999",403,Unknown,1,160.09,40300.0,0.0,Harvest,1
+Coffee,"16,000",195,Unknown,12,160.73,19500.0,0.0,Harvest,0
+Coffee,"16,000",200,Unknown,12,160.0,20000.0,0.0,Harvest,0
+Coffee,"16,098",619,Unknown,1,161.05,61900.0,0.0,Harvest,1
+Coffee,"16,100",100,Unknown,12,161.0,10000.0,0.0,Harvest,0
+Coffee,"16,204",72,Unknown,12,162.04,7200.0,0.0,Harvest,0
+Coffee,"16,390",310,Unknown,12,164.4,31000.0,0.0,Harvest,0
+Coffee,"16,498",539,Unknown,1,165.19,53900.0,0.0,Harvest,1
+Coffee,"16,500",167,Unknown,1,165.0,16700.0,0.0,Harvest,1
+Coffee,"16,500",62,Unknown,1,165.0,6200.0,0.0,Harvest,1
+Coffee,"16,500",660,Unknown,1,165.56,66000.0,0.0,Harvest,1
+Coffee,"16,500",744,Unknown,12,165.21,74400.0,0.0,Harvest,0
+Coffee,"16,600",365,Unknown,1,166.0,36500.0,0.0,Harvest,1
+Coffee,"16,610",150,Unknown,1,166.1,15000.0,0.0,Harvest,1
+Coffee,"16,690",503,Unknown,1,166.99,50300.0,0.0,Harvest,1
+Coffee,"16,699","16,702",Unknown,1,167.02,24900.0,0.0,Harvest,1
+Coffee,"16,710",210,Unknown,12,167.1,21000.0,0.0,Harvest,0
+Coffee,"16,850",165,Unknown,12,168.5,16500.0,0.0,Harvest,0
+Coffee,"16,899",105,Unknown,12,168.99,10500.0,0.0,Harvest,0
+Coffee,"17,000",100,Unknown,12,170.0,10000.0,0.0,Harvest,0
+Coffee,"17,000",282,Unknown,1,170.0,28200.0,0.0,Harvest,1
+Coffee,"17,201",410,Unknown,12,172.36,41000.0,0.0,Harvest,0
+Coffee,"17,298",619,Unknown,12,173.0,61900.0,0.0,Harvest,0
+Coffee,"17,300",204,Unknown,12,173.0,20400.0,0.0,Harvest,0
+Coffee,"17,350",500,Unknown,12,173.75,50000.0,0.0,Harvest,0
+Coffee,"17,385",709,Unknown,12,174.95,70900.0,0.0,Harvest,0
+Coffee,"17,450",340,Unknown,12,174.65,34000.0,0.0,Harvest,0
+Coffee,"17,490",254,Unknown,1,174.94,25400.0,0.0,Harvest,1
+Coffee,"17,500",118,Unknown,12,175.0,11800.0,0.0,Harvest,0
+Coffee,"17,500",171,Unknown,12,175.0,17100.0,0.0,Harvest,0
+Coffee,"17,500",519,Unknown,1,175.02,51900.0,0.0,Harvest,1
+Coffee,"17,600",125,Unknown,12,176.07,12500.0,0.0,Harvest,0
+Coffee,"17,605",307,Unknown,12,176.05,30700.0,0.0,Harvest,0
+Coffee,"17,650",929,Unknown,1,176.85,92900.0,0.0,Harvest,1
+Coffee,"17,700",109,Unknown,1,177.0,10900.0,0.0,Harvest,1
+Coffee,"17,770",750,Unknown,12,177.88,75000.0,0.0,Harvest,0
+Coffee,"17,800",195,Unknown,1,178.0,19500.0,0.0,Harvest,1
+Coffee,"17,890",449,Unknown,12,179.2,44900.0,0.0,Harvest,0
+Coffee,"17,999",211,Unknown,1,180.0,21100.0,0.0,Harvest,1
+Coffee,"17,999",414,Unknown,12,180.0,41400.0,0.0,Harvest,0
+Coffee,"18,000",450,Unknown,12,181.78,45000.0,0.0,Harvest,0
+Coffee,"18,150",175,Unknown,1,181.5,17500.0,0.0,Harvest,1
+Coffee,"18,230",406,Unknown,1,182.51,40600.0,0.0,Harvest,1
+Coffee,"18,251",63,Unknown,11,182.51,6300.0,0.0,Harvest,0
+Coffee,"18,288","1,016",Unknown,1,185.08,101600.0,0.0,Harvest,1
+Coffee,"18,299",258,Unknown,12,183.56,25800.0,0.0,Harvest,0
+Coffee,"18,299",400,Unknown,1,183.0,40000.0,0.0,Harvest,1
+Coffee,"18,300",105,Unknown,11,183.0,10500.0,0.0,Harvest,0
+Coffee,"18,300",112,Unknown,11,183.0,11200.0,0.0,Harvest,0
+Coffee,"18,300",489,Unknown,11,183.13,48900.0,0.0,Harvest,0
+Coffee,"18,300",779,Unknown,12,183.56,77900.0,0.0,Harvest,0
+Coffee,"18,303",50,Unknown,11,183.03,5000.0,0.0,Harvest,0
+Coffee,"18,350",120,Unknown,12,183.5,12000.0,0.0,Harvest,0
+Coffee,"18,350",506,Unknown,12,183.51,50600.0,0.0,Harvest,0
+Coffee,"18,350",603,Unknown,12,183.71,60300.0,0.0,Harvest,0
+Coffee,"18,351",328,Unknown,11,184.14,32800.0,0.0,Harvest,0
+Coffee,"18,390",488,Unknown,12,184.57,48800.0,0.0,Harvest,0
+Coffee,"18,399",350,Unknown,12,184.0,35000.0,0.0,Harvest,0
+Coffee,"18,399",407,Unknown,12,184.07,40700.0,0.0,Harvest,0
+Coffee,"18,400",100,Unknown,11,184.01,10000.0,0.0,Harvest,0
+Coffee,"18,400","18,402",Unknown,12,184.02,40000.0,0.0,Harvest,0
+Coffee,"18,400",218,Unknown,12,184.0,21800.0,0.0,Harvest,0
+Coffee,"18,400",56,Unknown,11,184.0,5600.0,0.0,Harvest,0
+Coffee,"18,400",592,Unknown,12,184.0,59200.0,0.0,Harvest,0
+Coffee,"18,400",64,Unknown,11,184.0,6400.0,0.0,Harvest,0
+Coffee,"18,400",706,Unknown,12,184.47,70600.0,0.0,Harvest,0
+Coffee,"18,401",152,Unknown,11,184.01,15200.0,0.0,Harvest,0
+Coffee,"18,402",361,Unknown,12,184.02,36100.0,0.0,Harvest,0
+Coffee,"18,405",-,Unknown,12,184.05,80700.0,0.0,Harvest,0
+Coffee,"18,487",157,Unknown,12,184.94,15700.0,0.0,Harvest,0
+Coffee,"18,490",828,Unknown,11,185.7,82800.0,0.0,Harvest,0
+Coffee,"18,500",100,Unknown,11,185.0,10000.0,0.0,Harvest,0
+Coffee,"18,500",100,Unknown,12,185.0,10000.0,0.0,Harvest,0
+Coffee,"18,500",117,Unknown,12,185.0,11700.0,0.0,Harvest,0
+Coffee,"18,500",118,Unknown,11,185.0,11800.0,0.0,Harvest,0
+Coffee,"18,500",150,Unknown,11,185.0,15000.0,0.0,Harvest,0
+Coffee,"18,500",212,Unknown,11,185.0,21200.0,0.0,Harvest,0
+Coffee,"18,500",376,Unknown,11,185.0,37600.0,0.0,Harvest,0
+Coffee,"18,500",378,Unknown,11,185.0,37800.0,0.0,Harvest,0
+Coffee,"18,501",100,Unknown,11,185.01,10000.0,0.0,Harvest,0
+Coffee,"18,520",212,Unknown,11,185.34,21200.0,0.0,Harvest,0
+Coffee,"18,550",307,Unknown,11,185.52,30700.0,0.0,Harvest,0
+Coffee,"18,597",246,Unknown,11,185.99,24600.0,0.0,Harvest,0
+Coffee,"18,600",191,Unknown,11,186.0,19100.0,0.0,Harvest,0
+Coffee,"18,600",340,Unknown,11,186.0,34000.0,0.0,Harvest,0
+Coffee,"18,600",421,Unknown,11,186.86,42100.0,0.0,Harvest,0
+Coffee,"18,600",841,Unknown,11,187.93,84100.0,0.0,Harvest,0
+Coffee,"18,640",775,Unknown,12,186.65,77500.0,0.0,Harvest,0
+Coffee,"18,699",158,Unknown,11,186.99,15800.0,0.0,Harvest,0
+Coffee,"18,700","1,142",Unknown,11,187.78,114200.0,0.0,Harvest,0
+Coffee,"18,700",400,Unknown,11,187.0,40000.0,0.0,Harvest,0
+Coffee,"18,700",463,Unknown,11,187.95,46300.0,0.0,Harvest,0
+Coffee,"18,700",62,Unknown,12,187.0,6200.0,0.0,Harvest,0
+Coffee,"18,750",476,Unknown,11,187.7,47600.0,0.0,Harvest,0
+Coffee,"18,800",583,Unknown,11,188.42,58300.0,0.0,Harvest,0
+Coffee,"18,800",650,Unknown,1,188.01,65000.0,0.0,Harvest,1
+Coffee,"18,880","1,087",Unknown,11,189.27,108700.0,0.0,Harvest,0
+Coffee,"18,896",100,Unknown,11,188.96,10000.0,0.0,Harvest,0
+Coffee,"18,899",401,Unknown,11,188.99,40100.0,0.0,Harvest,0
+Coffee,"18,900","1,200",Unknown,11,189.7,120000.0,0.0,Harvest,0
+Coffee,"18,900",176,Unknown,11,189.68,17600.0,0.0,Harvest,0
+Coffee,"18,900",182,Unknown,11,189.0,18200.0,0.0,Harvest,0
+Coffee,"18,900",250,Unknown,11,189.0,25000.0,0.0,Harvest,0
+Coffee,"18,900",282,Unknown,11,189.0,28200.0,0.0,Harvest,0
+Coffee,"18,900",50,Unknown,11,189.0,5000.0,0.0,Harvest,0
+Coffee,"18,902",490,Unknown,11,189.6,49000.0,0.0,Harvest,0
+Coffee,"18,949",363,Unknown,11,189.49,36300.0,0.0,Harvest,0
+Coffee,"18,990",180,Unknown,12,189.97,18000.0,0.0,Harvest,0
+Coffee,"18,995",669,Unknown,12,189.99,66900.0,0.0,Harvest,0
+Coffee,"18,999",556,Unknown,11,190.47,55600.0,0.0,Harvest,0
+Coffee,"19,000",100,Unknown,12,190.0,10000.0,0.0,Harvest,0
+Coffee,"19,000",188,Unknown,11,190.0,18800.0,0.0,Harvest,0
+Coffee,"19,000",245,Unknown,11,190.0,24500.0,0.0,Harvest,0
+Coffee,"19,195",361,Unknown,11,192.14,36100.0,0.0,Harvest,0
+Grain,"13,900",261,Unknown,11,139.0,26100.0,0.0,Harvest,0
+Grain,"14,500",70,Unknown,11,145.0,7000.0,0.0,Harvest,0
+Grain,"14,510",291,Unknown,11,145.1,29100.0,0.0,Harvest,0
+Grain,"14,900",250,Unknown,1,149.0,25000.0,0.0,Harvest,1
+Grain,"15,000",380,Unknown,1,150.0,38000.0,0.0,Harvest,1
+Grain,"15,200",50,Unknown,1,152.0,5000.0,0.0,Harvest,1
+Grain,"16,200",431,Unknown,1,162.01,43100.0,0.0,Harvest,1
+Grain,"16,225",525,Unknown,1,164.07,52500.0,0.0,Harvest,1
+Grain,"16,700",65,Unknown,1,167.0,6500.0,0.0,Harvest,1
+Grain,"16,750",100,Unknown,1,167.5,10000.0,0.0,Harvest,1
+Grain,"17,500",200,Unknown,1,175.02,20000.0,0.0,Harvest,1
+Grain,"17,500",440,Unknown,1,175.87,44000.0,0.0,Harvest,1
+Grain,"17,598",498,Unknown,1,176.07,49800.0,0.0,Harvest,1
+Grain,"17,798",394,Unknown,1,178.02,39400.0,0.0,Harvest,1
+Grain,"18,300",212,Unknown,11,183.0,21200.0,0.0,Harvest,0
+Grain,"18,409",100,Unknown,11,184.09,10000.0,0.0,Harvest,0
+Grain,"18,500",59,Unknown,11,185.0,5900.0,0.0,Harvest,0
+Grain,"18,911",324,Unknown,11,189.34,32400.0,0.0,Harvest,0
+Grain,"18,997",518,Unknown,11,189.99,51800.0,0.0,Harvest,0
+Grain,"19,100",60,Unknown,11,191.0,6000.0,0.0,Harvest,0
+Grain,"19,200",150,Unknown,11,192.0,15000.0,0.0,Harvest,0
+Green Mung Bean,"15,000",54,Unknown,1,150.0,5400.0,0.0,Harvest,1
+Green Mung Bean,"15,000",71,Unknown,1,150.0,7100.0,0.0,Harvest,1
+Green Mung Bean,"17,897",-,Unknown,1,178.97,20000.0,0.0,Harvest,1
+Green Mung Bean,"17,897","17,900",Unknown,1,179.0,6200.0,0.0,Harvest,1
+Green Mung Bean,"17,900",100,Unknown,1,179.0,10000.0,0.0,Harvest,1
+Green Mung Bean,"17,900",87,Unknown,1,179.0,8700.0,0.0,Harvest,1
+Green Mung Bean,"17,988",72,Unknown,1,179.88,7200.0,0.0,Harvest,1
+Green Mung Bean,"18,000",150,Unknown,12,180.0,15000.0,0.0,Harvest,0
+Green Mung Bean,"18,000",177,Unknown,12,180.0,17700.0,0.0,Harvest,0
+Green Mung Bean,"18,000",77,Unknown,11,180.0,7700.0,0.0,Harvest,0
+Green Mung Bean,"18,100",50,Unknown,12,181.0,5000.0,0.0,Harvest,0
+Green Mung Bean,"18,100",70,Unknown,12,181.0,7000.0,0.0,Harvest,0
+Green Mung Bean,"18,200",100,Unknown,12,182.0,10000.0,0.0,Harvest,0
+Green Mung Bean,"18,200",303,Unknown,12,182.0,30300.0,0.0,Harvest,0
+Green Mung Bean,"18,248",445,Unknown,12,182.91,44500.0,0.0,Harvest,0
+Green Mung Bean,"18,298",140,Unknown,12,182.98,14000.0,0.0,Harvest,0
+Green Mung Bean,"18,400",163,Unknown,12,184.0,16300.0,0.0,Harvest,0
+Green Mung Bean,"18,400",493,Unknown,12,184.28,49300.0,0.0,Harvest,0
+Green Mung Bean,"18,400",70,Unknown,12,184.0,7000.0,0.0,Harvest,0
+Green Mung Bean,"18,405",72,Unknown,12,184.05,7200.0,0.0,Harvest,0
+Green Mung Bean,"18,500",922,Unknown,11,185.64,92200.0,0.0,Harvest,0
+Green Mung Bean,"18,555",230,Unknown,11,185.57,23000.0,0.0,Harvest,0
+Green Mung Bean,"18,598",50,Unknown,11,185.98,5000.0,0.0,Harvest,0
+Green Mung Bean,"18,600",223,Unknown,11,186.0,22300.0,0.0,Harvest,0
+Green Mung Bean,"18,650",146,Unknown,11,186.5,14600.0,0.0,Harvest,0
+Green Mung Bean,"18,700",375,Unknown,11,187.0,37500.0,0.0,Harvest,0
+Green Mung Bean,"18,700",70,Unknown,12,187.0,7000.0,0.0,Harvest,0
+Green Mung Bean,"18,720",375,Unknown,11,187.4,37500.0,0.0,Harvest,0
+Green Mung Bean,"18,720",72,Unknown,12,187.2,7200.0,0.0,Harvest,0
+Green Mung Bean,"18,740",221,Unknown,11,187.4,22100.0,0.0,Harvest,0
+Green Mung Bean,"18,800",425,Unknown,11,188.0,42500.0,0.0,Harvest,0
+Green Mung Bean,"18,800",78,Unknown,11,188.0,7800.0,0.0,Harvest,0
+Green Mung Bean,"18,800",82,Unknown,11,188.0,8200.0,0.0,Harvest,0
+Green Mung Bean,"18,850",222,Unknown,11,188.5,22200.0,0.0,Harvest,0
+Green Mung Bean,"18,900",71,Unknown,11,189.0,7100.0,0.0,Harvest,0
+Green Mung Bean,"19,000",201,Unknown,12,190.0,20100.0,0.0,Harvest,0
+Green Mung Bean,"19,000",222,Unknown,12,190.0,22200.0,0.0,Harvest,0
+Green Mung Bean,"19,000",300,Unknown,1,190.0,30000.0,0.0,Harvest,1
+Green Mung Bean,"19,000",87,Unknown,1,190.0,8700.0,0.0,Harvest,1
+Green Mung Bean,"19,002",451,Unknown,12,190.29,45100.0,0.0,Harvest,0
+Green Mung Bean,"19,300",107,Unknown,12,193.0,10700.0,0.0,Harvest,0
+Green Mung Bean,"19,300",222,Unknown,12,193.0,22200.0,0.0,Harvest,0
+Green Mung Bean,"19,300",527,Unknown,1,193.0,52700.0,0.0,Harvest,1
+Green Mung Bean,"19,348",70,Unknown,12,193.48,7000.0,0.0,Harvest,0
+Green Mung Bean,"19,350",207,Unknown,1,193.5,20700.0,0.0,Harvest,1
+Green Mung Bean,"19,350",232,Unknown,12,193.5,23200.0,0.0,Harvest,0
+Green Mung Bean,"19,350",362,Unknown,12,193.5,36200.0,0.0,Harvest,0
+Green Mung Bean,"19,350",706,Unknown,12,193.5,70600.0,0.0,Harvest,0
+Green Mung Bean,"19,360",302,Unknown,12,194.04,30200.0,0.0,Harvest,0
+Green Mung Bean,"19,398",630,Unknown,12,194.34,63000.0,0.0,Harvest,0
+Green Mung Bean,"19,400",222,Unknown,12,194.0,22200.0,0.0,Harvest,0
+Green Mung Bean,"19,400",238,Unknown,12,194.0,23800.0,0.0,Harvest,0
+Green Mung Bean,"19,400",400,Unknown,12,194.5,40000.0,0.0,Harvest,0
+Green Mung Bean,"19,400",461,Unknown,12,194.03,46100.0,0.0,Harvest,0
+Green Mung Bean,"19,400",639,Unknown,12,194.02,63900.0,0.0,Harvest,0
+Green Mung Bean,"19,500",323,Unknown,12,195.35,32300.0,0.0,Harvest,0
+Green Mung Bean,"19,500",438,Unknown,12,195.05,43800.0,0.0,Harvest,0
+Green Mung Bean,"19,999",163,Unknown,11,200.0,16300.0,0.0,Harvest,0
+Green Mung Bean,"20,000",100,Unknown,11,200.0,10000.0,0.0,Harvest,0
+Green Mung Bean,"20,000",100,Unknown,11,200.0,10000.0,0.0,Harvest,0
+Green Mung Bean,"20,000",225,Unknown,11,200.0,22500.0,0.0,Harvest,0
+Green Mung Bean,"20,000",356,Unknown,11,200.0,35600.0,0.0,Harvest,0
+Green Mung Bean,"20,000",400,Unknown,11,200.0,40000.0,0.0,Harvest,0
+Green Mung Bean,"20,400",70,Unknown,11,204.0,7000.0,0.0,Harvest,0
+Green Mung Bean,"20,499",380,Unknown,11,205.0,38000.0,0.0,Harvest,0
+Green Mung Bean,"20,500",148,Unknown,12,205.0,14800.0,0.0,Harvest,0
+Green Mung Bean,"20,500",60,Unknown,12,205.0,6000.0,0.0,Harvest,0
+Pea Beans,"12,500",164,Unknown,1,125.0,16400.0,0.0,Harvest,1
+Pea Beans,"12,700",220,Unknown,1,127.0,22000.0,0.0,Harvest,1
+Pea Beans,"12,800",100,Unknown,1,128.0,10000.0,0.0,Harvest,1
+Pea Beans,"12,800",159,Unknown,1,128.01,15900.0,0.0,Harvest,1
+Pea Beans,"12,800",200,Unknown,1,128.0,20000.0,0.0,Harvest,1
+Pea Beans,"13,000",-,Unknown,1,130.0,10100.0,0.0,Harvest,1
+Pea Beans,"13,000",123,Unknown,1,130.0,12300.0,0.0,Harvest,1
+Pea Beans,"13,000",261,Unknown,1,130.0,26100.0,0.0,Harvest,1
+Pea Beans,"13,000",60,Unknown,12,130.0,6000.0,0.0,Harvest,0
+Pea Beans,"13,000",60,Unknown,1,130.0,6000.0,0.0,Harvest,1
+Pea Beans,"13,010",50,Unknown,12,130.1,5000.0,0.0,Harvest,0
+Pea Beans,"13,500",124,Unknown,12,135.0,12400.0,0.0,Harvest,0
+Pea Beans,"13,500",56,Unknown,12,135.0,5600.0,0.0,Harvest,0
+Pea Beans,"13,700",81,Unknown,12,137.0,8100.0,0.0,Harvest,0
+Pea Beans,"13,800",200,Unknown,11,138.0,20000.0,0.0,Harvest,0
+Pea Beans,"13,800",278,Unknown,12,138.0,27800.0,0.0,Harvest,0
+Pea Beans,"14,000",266,Unknown,12,140.0,26600.0,0.0,Harvest,0
+Pea Beans,"14,150",100,Unknown,11,141.5,10000.0,0.0,Harvest,0
+Pea Beans,"14,150",135,Unknown,12,141.5,13500.0,0.0,Harvest,0
+Pea Beans,"14,150",50,Unknown,12,141.5,5000.0,0.0,Harvest,0
+Pea Beans,"14,200",100,Unknown,11,142.0,10000.0,0.0,Harvest,0
+Pea Beans,"14,200",252,Unknown,11,142.0,25200.0,0.0,Harvest,0
+Pea Beans,"14,300",427,Unknown,12,143.0,42700.0,0.0,Harvest,0
+Pea Beans,"14,400",400,Unknown,12,144.0,40000.0,0.0,Harvest,0
+Pea Beans,"14,498","1,032",Unknown,11,145.0,103200.0,0.0,Harvest,0
+Pea Beans,"14,498",427,Unknown,12,145.0,42700.0,0.0,Harvest,0
+Pea Beans,"14,500",139,Unknown,12,145.0,13900.0,0.0,Harvest,0
+Pea Beans,"14,500",200,Unknown,11,145.03,20000.0,0.0,Harvest,0
+Pea Beans,"14,500",213,Unknown,11,145.0,21300.0,0.0,Harvest,0
+Pea Beans,"14,500",60,Unknown,12,145.0,6000.0,0.0,Harvest,0
+Pea Beans,"14,500",65,Unknown,11,145.0,6500.0,0.0,Harvest,0
+Pea Beans,"14,700",243,Unknown,11,147.0,24300.0,0.0,Harvest,0
+Pea Beans,"14,800",242,Unknown,12,148.0,24200.0,0.0,Harvest,0
+Pea Beans,"15,000",257,Unknown,11,151.11,25700.0,0.0,Harvest,0
+Pea Beans,"15,000",396,Unknown,11,150.0,39600.0,0.0,Harvest,0
+Pea Beans,"15,000",86,Unknown,11,150.0,8600.0,0.0,Harvest,0
+Pea Beans,"15,100",359,Unknown,11,151.28,35900.0,0.0,Harvest,0
+Pea Beans,"15,200",150,Unknown,11,152.0,15000.0,0.0,Harvest,0
+Pea Beans,"15,200",391,Unknown,11,152.0,39100.0,0.0,Harvest,0
+Pea Beans,"15,200",72,Unknown,11,152.0,7200.0,0.0,Harvest,0
+Pea Beans,RWPALG,Kombolcha,Unknown,11,137.0,10000.0,0.0,Harvest,0
+Pea Beans,RWPALG,Kombolcha,Unknown,11,134.0,10000.0,0.0,Harvest,0
+Pea Beans,RWPALG,Kombolcha,Unknown,11,139.5,25000.0,2.7537852736430475,Harvest,2
+Pea Beans,RWPALG,Kombolcha,Unknown,11,138.0,11000.0,2.322893310794389,Harvest,2
+Peabens,"13,000","13,003",Unknown,1,130.03,15000.0,0.0,Harvest,1
+Peabens,"13,000",60,Unknown,1,130.0,6000.0,0.0,Harvest,1
+Peabens,"13,700",121,Unknown,12,137.0,12100.0,0.0,Harvest,0
+Peabens,"14,300",119,Unknown,11,143.0,11900.0,0.0,Harvest,0
+Peabens,"14,450",131,Unknown,12,144.5,13100.0,0.0,Harvest,0
+Peabens,"14,600",61,Unknown,11,146.0,6100.0,0.0,Harvest,0
+Peabens,"14,900",368,Unknown,11,149.0,36800.0,0.0,Harvest,0
+Peabens,RWPALG,Kombolcha,Unknown,11,134.0,10000.0,0.0,Harvest,0
+Peabens,RWPALG,Kombolcha,Unknown,11,134.0,6700.0,0.0,Harvest,0
+Sesame,"13,500",574,Unknown,11,135.0,57400.0,0.0,Harvest,0
+Sesame,"13,550",631,Unknown,11,135.5,63100.0,0.0,Harvest,0
+Sesame,"13,650",232,Unknown,11,136.5,23200.0,0.0,Harvest,0
+Sesame,"13,720",677,Unknown,11,137.22,67700.0,0.0,Harvest,0
+Sesame,"13,850",348,Unknown,11,138.5,34800.0,0.0,Harvest,0
+Sesame,"13,900",400,Unknown,11,139.0,40000.0,0.0,Harvest,0
+Sesame,"13,960",79,Unknown,12,139.6,7900.0,0.0,Harvest,0
+Sesame,"14,000",190,Unknown,12,140.0,19000.0,0.0,Harvest,0
+Sesame,"14,000",221,Unknown,1,140.0,22100.0,0.0,Harvest,1
+Sesame,"14,058",74,Unknown,11,140.58,7400.0,0.0,Harvest,0
+Sesame,"14,100",100,Unknown,11,141.0,10000.0,0.0,Harvest,0
+Sesame,"14,116",223,Unknown,11,141.16,22300.0,0.0,Harvest,0
+Sesame,"14,150",227,Unknown,1,141.5,22700.0,0.0,Harvest,1
+Sesame,"14,200",228,Unknown,12,142.0,22800.0,0.0,Harvest,0
+Sesame,"14,200",50,Unknown,1,142.0,5000.0,0.0,Harvest,1
+Sesame,"14,300",134,Unknown,1,143.0,13400.0,0.0,Harvest,1
+Sesame,"14,399",100,Unknown,11,143.99,10000.0,0.0,Harvest,0
+Sesame,"14,400",153,Unknown,1,144.0,15300.0,0.0,Harvest,1
+Sesame,"14,500",137,Unknown,12,145.0,13700.0,0.0,Harvest,0
+Sesame,"14,500",200,Unknown,1,145.0,20000.0,0.0,Harvest,1
+Sesame,"14,520",70,Unknown,1,145.2,7000.0,0.0,Harvest,1
+Sesame,"14,525",250,Unknown,1,145.25,25000.0,0.0,Harvest,1
+Sesame,"14,600",76,Unknown,12,146.0,7600.0,0.0,Harvest,0
+Sesame,"14,700",57,Unknown,1,147.0,5700.0,0.0,Harvest,1
+Sesame,"14,708",212,Unknown,12,147.08,21200.0,0.0,Harvest,0
+Sesame,"14,750",106,Unknown,12,147.5,10600.0,0.0,Harvest,0
+Sesame,"14,800",91,Unknown,11,148.0,9100.0,0.0,Harvest,0
+Sesame,"14,950",200,Unknown,1,149.5,20000.0,0.0,Harvest,1
+Sesame,"14,950",200,Unknown,1,149.5,20000.0,0.0,Harvest,1
+Sesame,"14,997","15,000",Unknown,1,150.0,20000.0,0.0,Harvest,1
+Sesame,"15,000",200,Unknown,12,150.0,20000.0,0.0,Harvest,0
+Sesame,"15,000",200,Unknown,12,150.0,20000.0,0.0,Harvest,0
+Sesame,"15,000",400,Unknown,11,150.02,40000.0,0.0,Harvest,0
+Sesame,"15,100",100,Unknown,12,151.0,10000.0,0.0,Harvest,0
+Sesame,"15,100",106,Unknown,12,151.0,10600.0,0.0,Harvest,0
+Sesame,"15,150",286,Unknown,12,152.27,28600.0,0.0,Harvest,0
+Sesame,"15,200",206,Unknown,1,152.0,20600.0,0.0,Harvest,1
+Sesame,"15,300",100,Unknown,11,153.0,10000.0,0.0,Harvest,0
+Sesame,"15,400",100,Unknown,12,154.0,10000.0,0.0,Harvest,0
+Sesame,"15,400",168,Unknown,12,154.0,16800.0,0.0,Harvest,0
+Sesame,"16,002",318,Unknown,1,160.04,31800.0,0.0,Harvest,1
+Sesame,"16,200",200,Unknown,1,163.12,20000.0,0.0,Harvest,1
+Sesame,"16,200",379,Unknown,12,162.0,37900.0,0.0,Harvest,0
+Sesame,"16,203",312,Unknown,1,162.03,31200.0,0.0,Harvest,1
+Sesame,"16,270",440,Unknown,12,162.73,44000.0,0.0,Harvest,0
+Sesame,"16,499",434,Unknown,12,165.0,43400.0,0.0,Harvest,0
+Sesame,"16,500",272,Unknown,12,165.82,27200.0,0.0,Harvest,0
+Sesame,"16,600",174,Unknown,1,166.69,17400.0,0.0,Harvest,1
+Sesame,"16,700",422,Unknown,12,167.01,42200.0,0.0,Harvest,0
+Sesame,"16,719",50,Unknown,1,167.19,5000.0,0.0,Harvest,1
+Sesame,"16,900",767,Unknown,12,169.92,76700.0,0.0,Harvest,0
+Sesame,"16,950",660,Unknown,12,169.85,66000.0,0.0,Harvest,0
+Sesame,"16,990",828,Unknown,12,169.99,82800.0,0.0,Harvest,0
+Sesame,"17,000","1,285",Unknown,12,170.99,128500.0,0.0,Harvest,0
+Sesame,"17,000",100,Unknown,12,170.0,10000.0,0.0,Harvest,0
+Sesame,"17,000",106,Unknown,12,170.0,10600.0,0.0,Harvest,0
+Sesame,"17,079",400,Unknown,12,170.83,40000.0,0.0,Harvest,0
+Sesame,"17,300",158,Unknown,12,174.37,15800.0,0.0,Harvest,0
+Sesame,"17,300",871,Unknown,12,173.63,87100.0,0.0,Harvest,0
+Sesame,"17,380",156,Unknown,1,174.27,15600.0,0.0,Harvest,1
+Sesame,"17,400","1,090",Unknown,12,174.54,109000.0,0.0,Harvest,0
+Sesame,"17,500",126,Unknown,12,175.0,12600.0,0.0,Harvest,0
+Sesame,"17,500",168,Unknown,12,175.0,16800.0,0.0,Harvest,0
+Sesame,"17,500",178,Unknown,12,175.18,17800.0,0.0,Harvest,0
+Sesame,"17,500",56,Unknown,12,175.0,5600.0,0.0,Harvest,0
+Sesame,"17,500",649,Unknown,12,175.71,64900.0,0.0,Harvest,0
+Sesame,"17,550",156,Unknown,12,175.5,15600.0,0.0,Harvest,0
+Sesame,"17,588",466,Unknown,12,175.92,46600.0,0.0,Harvest,0
+Sesame,"17,598","1,171",Unknown,12,176.04,117100.0,0.0,Harvest,0
+Sesame,"17,600",185,Unknown,12,176.01,18500.0,0.0,Harvest,0
+Sesame,"17,600",245,Unknown,12,176.0,24500.0,0.0,Harvest,0
+Sesame,"17,600",69,Unknown,12,176.0,6900.0,0.0,Harvest,0
+Sesame,"17,650",284,Unknown,12,176.5,28400.0,0.0,Harvest,0
+Sesame,"17,700",155,Unknown,1,177.0,15500.0,0.0,Harvest,1
+Sesame,"17,700",175,Unknown,12,177.0,17500.0,0.0,Harvest,0
+Sesame,"17,700",50,Unknown,12,177.0,5000.0,0.0,Harvest,0
+Sesame,"17,700",73,Unknown,12,177.0,7300.0,0.0,Harvest,0
+Sesame,"17,800",203,Unknown,12,178.34,20300.0,0.0,Harvest,0
+Sesame,"17,800",220,Unknown,12,178.0,22000.0,0.0,Harvest,0
+Sesame,"17,800",395,Unknown,12,178.0,39500.0,0.0,Harvest,0
+Sesame,"17,850",432,Unknown,1,179.76,43200.0,0.0,Harvest,1
+Sesame,"17,900",100,Unknown,12,179.0,10000.0,0.0,Harvest,0
+Sesame,"17,990",67,Unknown,12,179.9,6700.0,0.0,Harvest,0
+Sesame,"17,995",268,Unknown,12,179.96,26800.0,0.0,Harvest,0
+Sesame,"17,998",494,Unknown,12,180.52,49400.0,0.0,Harvest,0
+Sesame,"18,000",100,Unknown,12,180.0,10000.0,0.0,Harvest,0
+Sesame,"18,000",105,Unknown,12,180.0,10500.0,0.0,Harvest,0
+Sesame,"18,000",193,Unknown,12,180.0,19300.0,0.0,Harvest,0
+Sesame,"18,000",352,Unknown,12,180.04,35200.0,0.0,Harvest,0
+Sesame,"18,000",373,Unknown,1,182.17,37300.0,0.0,Harvest,1
+Sesame,"18,000",50,Unknown,1,180.0,5000.0,0.0,Harvest,1
+Sesame,"18,100",91,Unknown,12,181.0,9100.0,0.0,Harvest,0
+Sesame,"18,200",165,Unknown,12,182.0,16500.0,0.0,Harvest,0
+Sesame,"18,200",639,Unknown,12,183.53,63900.0,0.0,Harvest,0
+Sesame,"18,299",388,Unknown,1,183.0,38800.0,0.0,Harvest,1
+Sesame,"18,388",419,Unknown,12,183.91,41900.0,0.0,Harvest,0
+Sesame,"18,389",-,Unknown,12,183.89,58100.0,0.0,Harvest,0
+Sesame,"18,396",151,Unknown,12,183.97,15100.0,0.0,Harvest,0
+Sesame,"18,399",842,Unknown,12,184.28,84200.0,0.0,Harvest,0
+Sesame,"18,400",50,Unknown,12,184.0,5000.0,0.0,Harvest,0
+Sesame,"18,450",75,Unknown,12,184.5,7500.0,0.0,Harvest,0
+Sesame,"18,480",206,Unknown,12,184.94,20600.0,0.0,Harvest,0
+Sesame,"18,500",118,Unknown,12,185.0,11800.0,0.0,Harvest,0
+Sesame,"18,500",157,Unknown,12,185.0,15700.0,0.0,Harvest,0
+Sesame,"18,600",905,Unknown,12,186.73,90500.0,0.0,Harvest,0
+Sesame,"18,694",310,Unknown,12,186.96,31000.0,0.0,Harvest,0
+Sesame,"18,980",180,Unknown,1,189.85,18000.0,0.0,Harvest,1
+Sesame,"19,000",-,Unknown,12,190.0,40000.0,0.0,Harvest,0
+Sesame,"19,000","1,221",Unknown,12,190.03,122100.0,0.0,Harvest,0
+Sesame,WWSSUG,WolaytaSodo,SNNPR,11,131.6,23500.0,0.0,Harvest,0
+Sesame,WWSSUG,WolaytaSodo,SNNPR,11,136.0,31100.0,0.0,Harvest,0
